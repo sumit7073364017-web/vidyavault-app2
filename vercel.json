@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!tg-media|manifest\\.webmanifest|sw\\.js|tg-sw\\.js|assets/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

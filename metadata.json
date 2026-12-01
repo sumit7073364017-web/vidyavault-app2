@@ -1,0 +1,6 @@
+{
+  "name": "VidyaVault11 - Telegram Study Portal",
+  "description": "निजी PW-स्टाइल स्टडी और फाइल मैनेजर जो सीधे Telegram क्लाउड से जुड़कर 2 GB तक के वीडियो लेक्चर और PDF नोट्स सुरक्षित रखता है।",
+  "requestFramePermission⅜s": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
